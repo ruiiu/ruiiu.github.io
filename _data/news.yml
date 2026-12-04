@@ -1,6 +1,11 @@
 # Newest first. The first `news_visible` items (set in _config.yml) are shown on
 # the homepage; the rest are folded under "Earlier news".
 
+- date: Dec 2026
+  description: >-
+    New paper: [Dream-Folding-Bench](https://zhengkid.github.io/dream-folding-bench/),
+    a benchmark testing whether coding agents can fold proteins on their own.
+
 - date: Sep 2026
   description: >-
     Two papers accepted to NeurIPS 2026:

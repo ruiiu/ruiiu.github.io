@@ -1,3 +1,32 @@
+- id: dream-folding-bench
+  short: "Dream-Folding-Bench"
+  theme: Agentic LLMs
+  title: "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?"
+  venue: Preprint, 2026
+  venue_short: Preprint, 2026
+  description: "A benchmark that asks general-purpose coding agents to predict all-atom protein structures for CASP16 targets from sequence alone, without specialized neural folding models, in open-book and closed-book settings."
+  project_page: https://zhengkid.github.io/dream-folding-bench/
+  arxiv: 2612.05675
+  github: google-research/dream-folding-bench
+  image: dream-folding-bench.png
+  authors:
+    - tong
+    - yanshuo
+    - xidong
+    - zhengzhang
+    - ruoqiao
+    - meiqi
+    - huiwen
+    - rui
+    - yisi
+    - hance
+    - kelin
+    - mingtian
+    - tianxin
+    - guannan
+    - xinwu
+    - heng
+
 - id: deltarubric
   short: "DeltaRubric"
   selected: true

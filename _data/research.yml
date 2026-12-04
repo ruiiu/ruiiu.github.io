@@ -18,4 +18,4 @@
   description: >-
     LLM agents that discover their own test-time scaling strategies and improve their exploration
     policies by replaying their own discovery history.
-  papers: [dream-rsi, autotts, small]
+  papers: [dream-rsi, autotts, dream-folding-bench, small]
