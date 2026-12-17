@@ -32,8 +32,8 @@
   selected: true
   theme: Reward modeling
   title: "DeltaRubric: Generative Multimodal Reward Modeling via Joint Planning and Verification"
-  venue: Preprint, 2026
-  venue_short: Preprint, 2026
+  venue: "The Fifteenth International Conference on Learning Representations (ICLR, 2027)"
+  venue_short: ICLR, 2027
   description: We propose DeltaRubric, a novel approach that reframes multimodal evaluation as an active, two-step visual investigation through a single shared MLLM, leveraging self-generated rubrics as guidance. 
   project_page: https://deltarubric.github.io
   arxiv: 2605.09269
@@ -52,7 +52,7 @@
 
 - id: lipsync
   short: "ATR"
-  selected: true
+  selected: false
   theme: Reward modeling
   title: "Align Then Reason: A Multimodal Lip-Sync Judge for Dubbing"
   venue: Preprint, 2026
@@ -164,8 +164,8 @@
   selected: true
   theme: Self-improvement
   title: "Dream-RSI: Recursive Self-Improvement through Evolving Worlds"
-  venue: Preprint, 2026
-  venue_short: Preprint, 2026
+  venue: "The Fifteenth International Conference on Learning Representations (ICLR, 2027)"
+  venue_short: ICLR, 2027
   description: "Dream-RSI turns an agent's completed discovery trees into a replay simulator, so new exploration policies can be evaluated and refined offline (by dreaming) before being redeployed online, closing a self-improvement loop at the exploration layer."
   project_page: https://www.dream-rsi.com
   github: zhengkid/Dream-RSI
