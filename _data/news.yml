@@ -3,6 +3,12 @@
 
 - date: Dec 2026
   description: >-
+    Two papers accepted to ICLR 2027:
+    [Dream-RSI](https://www.dream-rsi.com/) (recursive self-improvement) and
+    [DeltaRubric](https://deltarubric.github.io) (generative reward modeling).
+
+- date: Dec 2026
+  description: >-
     New paper: [Dream-Folding-Bench](https://zhengkid.github.io/dream-folding-bench/),
     a benchmark testing whether coding agents can fold proteins on their own.
 
